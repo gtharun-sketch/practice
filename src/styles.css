@@ -1,0 +1,15 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import url("../public/css/base/_global.css");
+@import url("../public/css/base/_reset.css");
+@import url("../public/css/base/_typography.css");
+@import url("../public/css/base/_variables.css");
+@import url("../public/css/base/_utilities.css");
+@import url("../public/css/layout/_header.css");
+@import url("../public/css/layout/_footer.css");
+@import url("../public/css/layout/_sidebar.css");
+@import url("../public/css/components/_buttons.css");
+@import url("../public/css/components/_cards.css");
+@import url("../public/css/components/_navbar.css");
+/* @import url("../public/css/themes/_light-theme.css");
+@import url("../public/css/themes/_dark-theme.css"); */
